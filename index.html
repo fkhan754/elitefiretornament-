@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elite Fire Tournaments | Premium Gaming Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --primary: #e74c3c;
+        --primary-dark: #c0392b;
+        --secondary: #3498db;
+        --accent: #f39c12;
+        --light: #ffffff;
+        --light-alt: #f9f9f9;
+        --dark: #2c3e50;
+        --dark-light: #34495e;
+        --text: #2c3e50;
+        --text-muted: #7f8c8d;
+        --success: #2ecc71;
+      }
+      body {
+        font-family: 'Poppins', sans-serif;
+        background-color: var(--light);
+        color: var(--text);
+        overflow-x: hidden;
+      }
+      h1, h2, h3, h4, h5 {
+        font-family: 'Orbitron', sans-serif;
+      }
+      @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.02); }
+        100% { transform: scale(1); }
+      }
+      .animate-pulse-custom {
+        animation: pulse 3s infinite;
+      }
+      .btn-primary, .btn-secondary {
+        padding: 0.75rem 2rem;
+        border-radius: 9999px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        transition: all 0.3s ease;
+        display: inline-block;
+        border: 2px solid transparent;
+        cursor: pointer;
+      }
+      .btn-primary {
+        background-color: var(--primary);
+        color: var(--light);
+        box-shadow: 0 4px 14px 0 rgba(231, 76, 60, 0.39);
+      }
+      .btn-primary:hover {
+        background-color: var(--primary-dark);
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px 0 rgba(231, 76, 60, 0.45);
+      }
+      .btn-secondary {
+        background-color: transparent;
+        color: var(--primary);
+        border-color: var(--primary);
+      }
+      .btn-secondary:hover {
+        background-color: var(--primary);
+        color: var(--light);
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px 0 rgba(231, 76, 60, 0.25);
+      }
+      .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+      .form-label {
+        font-weight: 600;
+        font-size: 0.875rem;
+        color: var(--text-muted);
+      }
+      .form-control {
+        width: 100%;
+        padding: 0.75rem 1rem;
+        border: 1px solid #d1d5db; /* gray-300 */
+        border-radius: 0.5rem;
+        transition: border-color 0.2s, box-shadow 0.2s;
+        background-color: var(--light);
+        color: var(--text);
+      }
+      .form-control:focus {
+        outline: none;
+        border-color: var(--primary);
+        box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.2);
+      }
+      select.form-control {
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+        background-position: right 0.5rem center;
+        background-repeat: no-repeat;
+        background-size: 1.5em 1.5em;
+        padding-right: 2.5rem;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'poppins': ['Poppins', 'sans-serif'],
+              'orbitron': ['Orbitron', 'sans-serif'],
+            },
+            colors: {
+              primary: 'var(--primary)',
+              'primary-dark': 'var(--primary-dark)',
+              secondary: 'var(--secondary)',
+              accent: 'var(--accent)',
+              light: 'var(--light)',
+              'light-alt': 'var(--light-alt)',
+              dark: 'var(--dark)',
+              'dark-light': 'var(--dark-light)',
+              'text-main': 'var(--text)',
+              'text-muted': 'var(--text-muted)',
+              success: 'var(--success)',
+            }
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.27.0",
+    "react-markdown": "https://aistudiocdn.com/react-markdown@^10.1.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
